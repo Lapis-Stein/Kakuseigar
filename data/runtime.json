@@ -2587,6 +2587,68 @@
         }
       ],
       "draft_intro_by_taste": {}
+    },
+    {
+      "id": "17",
+      "title": "蒼空描く君には分かった地平は",
+      "pixiv_url": "https://www.pixiv.net/novel/show.php?id=29841089",
+      "author_caption": "○○月××日 地獄の片隅で花畑を見つけた　あの幽香がいるのは意外　期待大\n○○月△△日 今日は地獄の女神と遭遇　彼女たっての希望らしい　期待超大",
+      "taste": {
+        "banter": 2,
+        "schemes": 1,
+        "craft": 3,
+        "action": 0,
+        "warmth": 2,
+        "reflection": 4,
+        "values": 3
+      },
+      "light_entry": 2,
+      "entry_penalty": 0,
+      "characters": [
+        {
+          "id": "seiga",
+          "name": "霍青娥",
+          "role": "main",
+          "behavior": {
+            "curiosity": 2,
+            "conviction": 1,
+            "bargaining": 0,
+            "care": 1,
+            "practicality": 1,
+            "caution": 1
+          },
+          "favorite_eligible": true
+        },
+        {
+          "id": "yuuka",
+          "name": "風見幽香",
+          "role": "main",
+          "behavior": {
+            "curiosity": 1,
+            "conviction": 2,
+            "bargaining": 0,
+            "care": 1,
+            "practicality": 2,
+            "caution": 1
+          },
+          "favorite_eligible": true
+        },
+        {
+          "id": "hecatia",
+          "name": "ヘカーティア・ラピスラズリ",
+          "role": "support",
+          "behavior": {
+            "curiosity": 0,
+            "conviction": 1,
+            "bargaining": 0,
+            "care": 1,
+            "practicality": 1,
+            "caution": 0
+          },
+          "favorite_eligible": true
+        }
+      ],
+      "draft_intro_by_taste": {}
     }
   ]
 }

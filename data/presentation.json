@@ -1,5 +1,5 @@
 {
-  "dataset_version": "0.4-ui-20261127",
+  "dataset_version": "0.4-ui-20261209",
   "site_title": "青娥の小説案内",
   "site_url": "https://lapis-stein.github.io/Kakuseigar/",
   "site_description": "少しお話ししませんか。青娥が、あなたの好みに合いそうな東方二次創作小説をご案内します。",
@@ -84,6 +84,13 @@
       "width": 1024,
       "height": 1536,
       "alt": "『名代の帰る先』のイメージ画"
+    },
+    "17": {
+      "preview": "assets/works/17-preview.webp",
+      "full": "assets/works/17.webp",
+      "width": 1024,
+      "height": 1536,
+      "alt": "『蒼空描く君には分かった地平は』のイメージ画"
     },
     "01": {
       "preview": "assets/works/01-preview.webp",
