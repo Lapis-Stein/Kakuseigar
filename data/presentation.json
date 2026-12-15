@@ -1,5 +1,5 @@
 {
-  "dataset_version": "0.4-ui-20261209",
+  "dataset_version": "0.4-ui-20261216",
   "site_title": "青娥の小説案内",
   "site_url": "https://lapis-stein.github.io/Kakuseigar/",
   "site_description": "少しお話ししませんか。青娥が、あなたの好みに合いそうな東方二次創作小説をご案内します。",
@@ -91,6 +91,13 @@
       "width": 1024,
       "height": 1536,
       "alt": "『蒼空描く君には分かった地平は』のイメージ画"
+    },
+    "18": {
+      "preview": "assets/works/18-preview.webp",
+      "full": "assets/works/18.webp",
+      "width": 1024,
+      "height": 1536,
+      "alt": "『甘いのは、雨が上がるまで』のイメージ画"
     },
     "01": {
       "preview": "assets/works/01-preview.webp",

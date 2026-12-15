@@ -146,7 +146,11 @@
       "T17",
       "B17",
       "T18",
-      "B18"
+      "B18",
+      "T19",
+      "B19",
+      "T20",
+      "B20"
     ],
     "continuation_selection": {
       "method": "remaining_top_spread",
@@ -1558,6 +1562,156 @@
         }
       ],
       "allow_skip": true
+    },
+    {
+      "id": "T19",
+      "channel": "taste",
+      "family": "return-to-a-place",
+      "text": "登場人物が、何年かぶりに馴染みの場所へ戻った。どんな変化を見届けたい？",
+      "options": [
+        {
+          "id": "a",
+          "text": "古い決まりを守りたい人と、今こそ変えたい人が向き合う。",
+          "weights": {
+            "values": 3
+          }
+        },
+        {
+          "id": "b",
+          "text": "昔は使いこなせなかった道具が、思わぬ工夫で暮らしに根づいている。",
+          "weights": {
+            "craft": 3
+          }
+        },
+        {
+          "id": "c",
+          "text": "景色はあの頃のままなのに、戻ってきた人には違って見える。",
+          "weights": {
+            "reflection": 3
+          }
+        },
+        {
+          "id": "d",
+          "text": "呼び方や座る場所が変わって、二人の距離が少し近づいている。",
+          "weights": {
+            "warmth": 3
+          }
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "T20",
+      "channel": "taste",
+      "family": "before-dawn",
+      "text": "夜明けまでの一幕。つい続きを読みたくなるのは？",
+      "options": [
+        {
+          "id": "a",
+          "text": "互いに本音を隠し、短いやり取りで主導権が入れ替わる。",
+          "weights": {
+            "schemes": 3
+          }
+        },
+        {
+          "id": "b",
+          "text": "誰かの余計なひとことで、真面目な段取りが次々と崩れていく。",
+          "weights": {
+            "banter": 3
+          }
+        },
+        {
+          "id": "c",
+          "text": "夜が明ける前に、追手の包囲を抜けようとする。",
+          "weights": {
+            "action": 3
+          }
+        },
+        {
+          "id": "d",
+          "text": "別れの話を切り出せないまま、二人はふだんどおりに夜を過ごす。",
+          "weights": {
+            "warmth": 1,
+            "reflection": 2
+          }
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "B19",
+      "channel": "behavior",
+      "family": "unlabelled-seeds",
+      "text": "何の花が咲くか分からない種をもらった。鉢は一つだけ。どうしよう？",
+      "options": [
+        {
+          "id": "a",
+          "text": "まずは一粒だけ植えて、どんな芽が出るか観察する。",
+          "weights": {
+            "curiosity": 3
+          }
+        },
+        {
+          "id": "b",
+          "text": "くれた人に、植える時期や気をつけることを確かめる。",
+          "weights": {
+            "caution": 3
+          }
+        },
+        {
+          "id": "c",
+          "text": "水やりを続けやすい置き場所を決め、世話できる分だけ植える。",
+          "weights": {
+            "practicality": 3
+          }
+        },
+        {
+          "id": "d",
+          "text": "花を育てたがっていた人を誘って、種を分ける。",
+          "weights": {
+            "care": 3
+          }
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "B20",
+      "channel": "behavior",
+      "family": "clock-at-the-meeting-place",
+      "text": "待ち合わせ場所の時計と自分の時計が一時間ずれていた。連れは、もう出発しようと言う。どうする？",
+      "options": [
+        {
+          "id": "a",
+          "text": "自分の時計で約束の時刻になるまではここで待つ、と伝える。",
+          "weights": {
+            "conviction": 3
+          }
+        },
+        {
+          "id": "b",
+          "text": "一人がここで待って、もう一人は先へ行く分担を提案する。",
+          "weights": {
+            "bargaining": 3
+          }
+        },
+        {
+          "id": "c",
+          "text": "もう一つ別の時計を見てから、出発する時刻を決める。",
+          "weights": {
+            "caution": 3
+          }
+        },
+        {
+          "id": "d",
+          "text": "連れが急いでいる理由を聞いて、待たせずに済むよう来る人へ連絡する。",
+          "weights": {
+            "care": 2,
+            "practicality": 1
+          }
+        }
+      ],
+      "allow_skip": true
     }
   ],
   "works": [
@@ -2644,6 +2798,68 @@
             "care": 1,
             "practicality": 1,
             "caution": 0
+          },
+          "favorite_eligible": true
+        }
+      ],
+      "draft_intro_by_taste": {}
+    },
+    {
+      "id": "18",
+      "title": "甘いのは、雨が上がるまで",
+      "pixiv_url": "https://www.pixiv.net/novel/show.php?id=29898872",
+      "author_caption": "霍青娥が雨宿りに訪れた人里の古い商家。居合わせたのは、貧乏神と吸血鬼だった。\nレミリアの気まぐれに端を発した、三者を巻き込んだ明日の晩御飯を巡る戦いが始まる。",
+      "taste": {
+        "banter": 3,
+        "schemes": 4,
+        "craft": 1,
+        "action": 0,
+        "warmth": 3,
+        "reflection": 3,
+        "values": 3
+      },
+      "light_entry": 3,
+      "entry_penalty": 0,
+      "characters": [
+        {
+          "id": "seiga",
+          "name": "霍青娥",
+          "role": "main",
+          "behavior": {
+            "curiosity": 2,
+            "conviction": 0,
+            "bargaining": 1,
+            "care": 1,
+            "practicality": 1,
+            "caution": 1
+          },
+          "favorite_eligible": true
+        },
+        {
+          "id": "shion",
+          "name": "依神紫苑",
+          "role": "main",
+          "behavior": {
+            "curiosity": 1,
+            "conviction": 1,
+            "bargaining": 0,
+            "care": 1,
+            "practicality": 2,
+            "caution": 1
+          },
+          "favorite_eligible": true
+        },
+        {
+          "id": "remilia",
+          "name": "レミリア・スカーレット",
+          "role": "main",
+          "behavior": {
+            "curiosity": 1,
+            "conviction": 1,
+            "bargaining": 2,
+            "care": 2,
+            "practicality": 1,
+            "caution": 1
           },
           "favorite_eligible": true
         }
