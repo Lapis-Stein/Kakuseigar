@@ -150,7 +150,8 @@
       "T19",
       "B19",
       "T20",
-      "B20"
+      "B20",
+      "T21"
     ],
     "continuation_selection": {
       "method": "remaining_top_spread",
@@ -1712,6 +1713,43 @@
         }
       ],
       "allow_skip": true
+    },
+    {
+      "id": "T21",
+      "channel": "taste",
+      "family": "third-time",
+      "text": "同じ出来事が三度続いた。三度目に見てみたいのは？",
+      "options": [
+        {
+          "id": "a",
+          "text": "いつもの台詞を先に言われて、言うはずの人が吹き出す。",
+          "weights": {
+            "banter": 3
+          }
+        },
+        {
+          "id": "b",
+          "text": "回を重ねるたびに手順が変わり、最後は見事な手際になる。",
+          "weights": {
+            "craft": 3
+          }
+        },
+        {
+          "id": "c",
+          "text": "二度まで見過ごしていた小さな仕草の意味が、ようやく分かる。",
+          "weights": {
+            "reflection": 3
+          }
+        },
+        {
+          "id": "d",
+          "text": "今まで黙って従っていた一人が、今回は譲れない理由を口にする。",
+          "weights": {
+            "values": 3
+          }
+        }
+      ],
+      "allow_skip": true
     }
   ],
   "works": [
@@ -2862,6 +2900,117 @@
             "caution": 1
           },
           "favorite_eligible": true
+        }
+      ],
+      "draft_intro_by_taste": {}
+    },
+    {
+      "id": "19",
+      "title": "鍋奉行の仰せのままに",
+      "pixiv_url": "https://www.pixiv.net/novel/show.php?id=29997783",
+      "author_caption": "ある冬の日、博麗神社境内。こじんまりとしたかまくらで、霊夢は鍋をしている。\n呼んでもないのに次から次へと迫りくる来訪者に、霊夢の鍋はどうなってしまうのか。",
+      "taste": {
+        "banter": 4,
+        "schemes": 0,
+        "craft": 3,
+        "action": 0,
+        "warmth": 2,
+        "reflection": 0,
+        "values": 1
+      },
+      "light_entry": 4,
+      "entry_penalty": 0,
+      "characters": [
+        {
+          "id": "reimu",
+          "name": "博麗霊夢",
+          "role": "main",
+          "behavior": {
+            "curiosity": 0,
+            "conviction": 2,
+            "bargaining": 0,
+            "care": 0,
+            "practicality": 1,
+            "caution": 1
+          },
+          "favorite_eligible": true
+        },
+        {
+          "id": "sakuya",
+          "name": "十六夜咲夜",
+          "role": "support",
+          "behavior": {
+            "curiosity": 0,
+            "conviction": 0,
+            "bargaining": 0,
+            "care": 1,
+            "practicality": 2,
+            "caution": 1
+          },
+          "favorite_eligible": true
+        },
+        {
+          "id": "seiga",
+          "name": "霍青娥",
+          "role": "support",
+          "behavior": {
+            "curiosity": 1,
+            "conviction": 0,
+            "bargaining": 0,
+            "care": 1,
+            "practicality": 1,
+            "caution": 0
+          },
+          "favorite_eligible": true
+        },
+        {
+          "id": "yuyuko",
+          "name": "西行寺幽々子",
+          "role": "support",
+          "behavior": {
+            "curiosity": 0,
+            "conviction": 0,
+            "bargaining": 0,
+            "care": 1,
+            "practicality": 1,
+            "caution": 0
+          },
+          "favorite_eligible": true
+        },
+        {
+          "id": "letty",
+          "name": "レティ・ホワイトロック",
+          "role": "support",
+          "behavior": {
+            "curiosity": 0,
+            "conviction": 1,
+            "bargaining": 0,
+            "care": 1,
+            "practicality": 1,
+            "caution": 0
+          },
+          "favorite_eligible": true
+        },
+        {
+          "id": "okina",
+          "name": "摩多羅隠岐奈",
+          "role": "support",
+          "behavior": {
+            "curiosity": 0,
+            "conviction": 1,
+            "bargaining": 0,
+            "care": 1,
+            "practicality": 0,
+            "caution": 0
+          },
+          "favorite_eligible": true
+        },
+        {
+          "id": "yukari",
+          "name": "八雲紫",
+          "role": "support",
+          "behavior": null,
+          "favorite_eligible": false
         }
       ],
       "draft_intro_by_taste": {}

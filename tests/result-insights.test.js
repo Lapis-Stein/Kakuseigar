@@ -109,11 +109,18 @@ test('remark selection uses unrounded proportions instead of tied displayed inte
 });
 
 test('related works use work profiles, excluding the source and ignoring reader answers', () => {
-  const a = fromWeights({ craft: 3, banter: 2 });
-  const b = fromWeights({ values: 3, reflection: 2 });
-  assert.deepEqual(a.relatedWorks.map(work => work.id), ['02', '11']);
+  const work = runtime.works[0];
+  const data = { ...runtime, works: [
+    work,
+    { ...work, id: 'near', taste: { ...work.taste, craft: 3 } },
+    { ...work, id: 'next', taste: { ...work.taste, banter: 1 } },
+    { ...work, id: 'far', taste: { ...work.taste, craft: 0, reflection: 4 } },
+  ] };
+  const result = { workId: work.id, answerCount: 1 };
+  const a = createResultInsights({ data, answers: [['T01', 'a']], result });
+  const b = createResultInsights({ data, answers: [['T01', 'd']], result });
+  assert.deepEqual(a.relatedWorks.map(work => work.id), ['near', 'next']);
   assert.deepEqual(b.relatedWorks, a.relatedWorks);
-  assert.ok(a.relatedWorks.every(work => work.id !== '01'));
 });
 
 test('related-work ties are stable by ID and small catalogs return only available works', () => {
